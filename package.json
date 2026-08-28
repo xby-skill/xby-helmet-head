@@ -1,0 +1,39 @@
+{
+  "name": "xby-helmet-head",
+  "version": "1.0.0",
+  "description": "输入一张图像，对其中的人体、头部和安全帽进行检测，输出图片中所有目标的检测框、置信度和标签。",
+  "keywords": [
+    "xby-helmet-head",
+    "xby",
+    "helmet",
+    "head",
+    "安全帽",
+    "人体",
+    "检测"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "cordis.patch.yml"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xby_skill/xby-helmet-head.git"
+  },
+  "homepage": "",
+  "bugs": {
+    "url": "https://github.com/xby_skill/xby-helmet-head/issues"
+  },
+  "author": "",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
